@@ -14,6 +14,8 @@ module.exports = defineConfig({
         { name: 'setup', testMatch: /.*\.setup\.js/ },
         {
             name: 'Chromium',
+            // grep: /@cart/,
+            grep: /@smoke/,
             use: {
                 ...devices['Desktop Chrome'],
                 // storageState: 'playwright/.auth/user.json',
@@ -22,13 +24,22 @@ module.exports = defineConfig({
         },
 
 
-        // {
-        //   name: 'Firefox',
-        //   use: { ...devices['Desktop Firefox'] },
-        // },
+        {
+          name: 'Firefox',
+          grep: /@ecom/,
+          use: { ...devices['Desktop Firefox'] },
+        },
+
         // {
         //   name: 'WebKit',
+        //   grep: /@smoketest/,
         //   use: { ...devices['Desktop Safari'] },
+        // },
+
+        // {
+        //     name: 'Microsoft Edge',
+        //     grep: /@ui/,
+        //     use: { ...devices['Desktop Edge'], channel: 'msedge' },
         // },
     ],
 });

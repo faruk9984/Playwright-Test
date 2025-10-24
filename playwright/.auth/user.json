@@ -2,7 +2,7 @@
   "cookies": [
     {
       "name": "OCSESSID",
-      "value": "48b4aed638c8d9d1719ac6220f",
+      "value": "e033e610dd9591e211eef1235a",
       "domain": "ecommerce-playground.lambdatest.io",
       "path": "/",
       "expires": -1,
@@ -15,7 +15,7 @@
       "value": "en-gb",
       "domain": ".ecommerce-playground.lambdatest.io",
       "path": "/",
-      "expires": 1763489712.302814,
+      "expires": 1763925296.419296,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -25,7 +25,7 @@
       "value": "USD",
       "domain": ".ecommerce-playground.lambdatest.io",
       "path": "/",
-      "expires": 1763489712.302901,
+      "expires": 1763925296.419354,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"

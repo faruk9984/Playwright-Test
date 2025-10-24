@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 import { login_locators } from './logintestlocator';
 import { login_data } from './logintestdata';
 
-test.describe('login test suit @smoke', () => {
+test.describe('login test suit @logindata', () => {
     test('verify lohin test', async ({ page }) => {
         await test.step('Given I navigate to login_page', async () => {
             await page.pause();
