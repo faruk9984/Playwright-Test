@@ -36,11 +36,11 @@ module.exports = defineConfig({
             use: { ...devices['Desktop Firefox'] },
         },
 
-        // {
-        //   name: 'WebKit',
-        //   grep: /@smoketest/,
-        //   use: { ...devices['Desktop Safari'] },
-        // },
+        {
+          name: 'WebKit',
+          grep: /@logindata/,
+          use: { ...devices['Desktop Safari'] },
+        },
 
         // {
         //     name: 'Microsoft Edge',
