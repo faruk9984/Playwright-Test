@@ -10,6 +10,7 @@
   "devDependencies": {
     "@applitools/eyes-playwright": "^1.40.4",
     "@playwright/test": "^1.56.0",
-    "@types/node": "^24.7.0"
+    "@types/node": "^24.7.0",
+    "netlify-cli": "^23.9.5"
   }
 }

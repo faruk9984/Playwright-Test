@@ -31,6 +31,7 @@ jobs:
       - name: Deploy to Netlify
         if: always()
         run: |
-          npx netlify deploy --site b53ea617-a641-44ee-ba3a-f7c6596e088b --prod --dir playwright-report
+          npx netlify deploy --site dbafd523-eed0-435c-bb7c-78ef28fcb6e6 --prod --dir playwright-report
+          
         env:
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
